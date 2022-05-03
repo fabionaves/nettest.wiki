@@ -18,37 +18,37 @@ Se for windows:
 
     cd nettestenv/
 
-    Faça um clone do repositório GIT do tracepp, com o comando
+Faça um clone do repositório GIT do tracepp, com o comando
 
     $ git clone https://github.com/fabionaves/nettest.git
 
-    Acesse a pasta nettest criada após a clonagem do repositório
+Acesse a pasta nettest criada após a clonagem do repositório
 
     $ cd nettest
 
-    Agora vamos instalar as dependências do Tracepp, com o comando:
+Agora vamos instalar as dependências do Tracepp, com o comando:
 
     $ pip3 install -r requirements.txt
 
-    Agora criamos o settings.py a partir do exemplo já disponibilizado, para isso faça uma copia de nettest/nettest/settings_examplo.py para nettest/nettest/settings.py
+Agora criamos o settings.py a partir do exemplo já disponibilizado, para isso faça uma copia de nettest/nettest/settings_examplo.py para nettest/nettest/settings.py
 
     $ cp nettest/settings_examplo.py nettest/settings.py
 
-    Vamos criar o banco de dados SQLite utilizado com o commando
+Vamos criar o banco de dados SQLite utilizado com o commando
 
     $ python3 manage.py makemigrations
 
     $ python3 manage.py migrate
 
-    Edite o arquivo settings.py para suas configurações.
+Edite o arquivo settings.py para suas configurações.
 
     Crie o usuário administrador do Nettest
 
     $ python3 manage.py createsuperuser
 
-    Inicie o servidor:
+Inicie o servidor:
 
     $ python3 manage.py runserver
 
-    Feito isso é só acessar a URL http://localhost:8000/
+Feito isso é só acessar a URL http://localhost:8000/
 
