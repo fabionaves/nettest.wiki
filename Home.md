@@ -2,8 +2,6 @@ OBS: Considerando python versão maior ou igual a 3.10, python3-venv e o GIT ins
 
 Crie o virtualenv que irá rodar o nettest, com o commando:
 
-     sudo su
-
      python3 -m venv nettestenv
 
 Inicie o virtualenv criado com o comando:
@@ -26,7 +24,7 @@ Acesse a pasta nettest criada após a clonagem do repositório
 
     cd nettest
 
-Agora vamos instalar as dependências do Tracepp, com o comando:
+Agora vamos instalar as dependências, com o comando:
 
     pip3 install -r requirements.txt
 
@@ -41,15 +39,21 @@ Se for no windows:
 
 Vamos criar o banco de dados SQLite utilizado com o commando
 
+-
 
     python3 manage.py makemigrations
+
+-
 
 
     python3 manage.py migrate
 
+-
+
 
     python3 manage.py makemigrations net
 
+-
 
     python3 manage.py migrate
 
