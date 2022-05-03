@@ -39,18 +39,15 @@ Se for no windows:
 
 Vamos criar o banco de dados SQLite utilizado com o commando
 
-
-- criando o banco inicial:
-
+criando o banco inicial:
 
     python3 manage.py migrate
 
-- criando os scripts das tabelas:
-
+criando os scripts das tabelas:
 
     python3 manage.py makemigrations net
 
-- criando as tabelas:
+criando as tabelas:
 
     python3 manage.py migrate
 
