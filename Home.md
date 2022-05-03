@@ -6,7 +6,7 @@ Crie o virtualenv que irá rodar o nettest, com o commando:
 
     $ python3 -m venv nettestenv
 
-    Inicie o virtualenv criado com o comando:
+Inicie o virtualenv criado com o comando:
 
     $ source nettestenv/bin/activate
 
@@ -14,7 +14,7 @@ Se for windows:
 
     nettestenv\Scripts\activate.bat
 
-    Entre na pasta criada:
+Entre na pasta criada:
 
     cd nettestenv/
 
@@ -42,7 +42,7 @@ Vamos criar o banco de dados SQLite utilizado com o commando
 
 Edite o arquivo settings.py para suas configurações.
 
-    Crie o usuário administrador do Nettest
+Crie o usuário administrador do Nettest
 
     $ python3 manage.py createsuperuser
 
