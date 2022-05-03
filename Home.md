@@ -34,7 +34,7 @@ Agora criamos o settings.py a partir do exemplo já disponibilizado, para isso f
 
 Se for no windows:
 
-    copy nettest/settings_exemplo.py nettest/settings.py
+    copy nettest\settings_exemplo.py nettest\settings.py
 
 
 Vamos criar o banco de dados SQLite utilizado com o commando
