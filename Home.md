@@ -38,11 +38,14 @@ Se for no windows:
 
     copy nettest/settings_exemplo.py nettest/settings.py
 
+
 Vamos criar o banco de dados SQLite utilizado com o commando
 
-    $ python3 manage.py makemigrations
+    touch db.sqlite3
 
-    $ python3 manage.py migrate
+    python3 manage.py makemigrations
+
+    python3 manage.py migrate
 
 Edite o arquivo settings.py para suas configurações.
 
