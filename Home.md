@@ -1,4 +1,4 @@
-OBS: Considerando python versão maior que a 3.0, python3-venv e o GIT instalados no PC
+OBS: Considerando python versão maior que a 3.10, python3-venv e o GIT instalados no PC. No windows é necessário o visualcppbuildtool. 
 
 Crie o virtualenv que irá rodar o nettest, com o commando:
 
