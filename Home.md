@@ -2,13 +2,13 @@ OBS: Considerando python versão maior que a 3.10, python3-venv e o GIT instalad
 
 Crie o virtualenv que irá rodar o nettest, com o commando:
 
-    $ sudo su
+     sudo su
 
-    $ python3 -m venv nettestenv
+     python3 -m venv nettestenv
 
 Inicie o virtualenv criado com o comando:
 
-    $ source nettestenv/bin/activate
+     source nettestenv/bin/activate
 
 Se for windows:
 
@@ -20,19 +20,23 @@ Entre na pasta criada:
 
 Faça um clone do repositório GIT do tracepp, com o comando
 
-    $ git clone https://github.com/fabionaves/nettest.git
+    git clone https://github.com/fabionaves/nettest.git
 
 Acesse a pasta nettest criada após a clonagem do repositório
 
-    $ cd nettest
+    cd nettest
 
 Agora vamos instalar as dependências do Tracepp, com o comando:
 
-    $ pip3 install -r requirements.txt
+    pip3 install -r requirements.txt
 
 Agora criamos o settings.py a partir do exemplo já disponibilizado, para isso faça uma copia de nettest/nettest/settings_examplo.py para nettest/nettest/settings.py
 
-    $ cp nettest/settings_examplo.py nettest/settings.py
+    cp nettest/settings_exemplo.py nettest/settings.py
+
+Se for no windows:
+
+    copy nettest/settings_exemplo.py nettest/settings.py
 
 Vamos criar o banco de dados SQLite utilizado com o commando
 
