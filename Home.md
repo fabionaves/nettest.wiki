@@ -58,11 +58,11 @@ Edite o arquivo settings.py para suas configurações.
 
 Crie o usuário administrador do Nettest
 
-    $ python3 manage.py createsuperuser
+    python3 manage.py createsuperuser
 
 Inicie o servidor:
 
-    $ python3 manage.py runserver
+     python3 manage.py runserver
 
 Feito isso é só acessar a URL http://localhost:8000/
 
